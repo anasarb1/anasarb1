@@ -1,11 +1,15 @@
 <h1 align="center">Ans Arab</h1>
-<h3 align="center">Final-year CS Student @ University of Roehampton | DevOps | Cybersecurity | Cloud | ML</h3>
+<h3 align="center">Computer Science Graduate | Building and shipping real projects | Open to new opportunities</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ans-arab-a60a28223">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
+
+---
+
+I build things end-to-end and ship them — from a Flask API with real auth and monitoring, to cloud infrastructure on AWS and Azure, to CI/CD pipelines that actually gate on tests. I like translating technical work for non-technical audiences, and I'm looking at roles across software engineering, cloud/DevOps, sales engineering, and project management.
 
 ---
 
@@ -23,11 +27,11 @@
 
 ---
 
-### What I'm Building
+### What I'm building
 
-- **AslipureCare CI/CD Pipeline** — Final Year Project: automated healthcare data pipeline with Docker & GitHub Actions
-- **TechReads Data Engineering Pipeline** — End-to-end pipeline: web scraping, MySQL, Apache NiFi, MongoDB
-- **ML Regression & CNN Classifier** — Random Forest regression + CNN image classifier for football team recognition
+- **[AslipureCare API](https://github.com/anasarb1/aslipurecare-api)** — Flask microservice with JWT auth, SQLite persistence, and a metrics endpoint
+- **[Cloud-Native E-commerce](https://github.com/anasarb1/cloud-native-ecommerce)** — Containerized app deployed to AWS EKS via Terraform, with full CI/CD and monitoring
+- **[Multi-Cloud Monitoring](https://github.com/anasarb1/multi-cloud-monitoring)** — Unified observability across AWS and Azure using Prometheus, Grafana, and Kafka
 
 ---
 
@@ -36,9 +40,9 @@
 | Category | Technologies |
 |---|---|
 | **Languages** | Python, Java, SQL, Bash, JavaScript, HTML/CSS |
-| **DevOps & Cloud** | Docker, GitHub Actions, AWS, Terraform, Apache NiFi |
-| **Cybersecurity** | Kali Linux, Wireshark, Nmap, Metasploit, OSINT |
+| **DevOps & Cloud** | Docker, GitHub Actions, AWS, Azure, Terraform, Kubernetes |
 | **Data & ML** | Pandas, scikit-learn, TensorFlow, MySQL, MongoDB |
+| **Security** | Kali Linux, Wireshark, Nmap, OSINT |
 
 ---
 
